@@ -1,0 +1,14 @@
+.gradle/
+build/
+out/
+
+*.class
+*.log
+
+.DS_Store
+.idea/
+*.iml
+
+application-local.yml
+application-secret.yml
+
